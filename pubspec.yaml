@@ -27,7 +27,7 @@ dev_dependencies:
   build_runner: ^2.15.1
 
 flutter_icons:
- image_path: "icon/icon_master.png"
+ image_path: "icon/app_icon.png"
  android: true
  ios: true
 
